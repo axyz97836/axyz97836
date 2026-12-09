@@ -49,16 +49,37 @@ I'm a **B.Tech Computer Science student at IIIT Lucknow** interested in full-sta
 
 ### Hacktoberfest 2026
 
-<p align="left">
-  <a href="https://hacktoberfest.com/">
-    <img src="https://img.shields.io/badge/Hacktoberfest%202026-Completionist-16803C?style=for-the-badge&logo=github&logoColor=white" alt="Hacktoberfest 2026 Completionist" />
+<p align="center">
+  <a href="https://dev.to/axyz97836">
+    <img src="https://img.shields.io/badge/Hacktoberfest_2026-Completionist-16A36A?style=for-the-badge&logo=dev.to&logoColor=white" />
   </a>
-  <a href="https://hacktoberfest.com/">
-    <img src="https://img.shields.io/badge/Hacktoberfest%202026-Completionist%2B%2B-165DAB?style=for-the-badge&logo=github&logoColor=white" alt="Hacktoberfest 2026 Completionist++" />
+  <a href="https://dev.to/axyz97836">
+    <img src="https://img.shields.io/badge/Hacktoberfest_2026-Completionist%2B%2B-8A63D2?style=for-the-badge&logo=dev.to&logoColor=white" />
   </a>
 </p>
 
-Earned both the **Completionist** and **Completionist++** milestones during Hacktoberfest 2026 through open-source contributions.
+<p align="center">
+  Achieved both Completionist and
+  Completionist++ milestones during Hacktoberfest 2026.
+</p>
+
+<h3 align="center">🚀 My Hacktoberfest Projects</h3>
+
+<p align="center">
+  <a href="https://dev.to/axyz97836/echoarchive-preserving-authentic-spoken-memories-with-local-speech-grounded-open-weight-ai-5g4i">
+    <b>EchoArchive</b>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://dev.to/axyz97836/slothdesk-i-built-a-local-ai-file-organizer-so-i-could-stop-sorting-files-manually-id2">
+    <b>SlothDesk</b>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dev.to/axyz97836">
+    Visit my DEV Community Profile
+  </a>
+</p>
 
 ---
 
