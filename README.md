@@ -97,20 +97,10 @@ Earned both the **Completionist** and **Completionist++** milestones during Hack
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=axyz97836&theme=github_dark" alt="GitHub profile summary" />
-  <br /><br />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=axyz97836&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axyz97836&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Most used programming languages" />
   <br /><br />
   <img width="70%" src="https://streak-stats.demolab.com?user=axyz97836&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=axyz97836&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub profile trophies" />
 </div>
 
 ---
@@ -118,15 +108,19 @@ Earned both the **Completionist** and **Completionist++** milestones during Hack
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=axyz97836&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  <img width="98%" src="./profile/contributions.svg" alt="GitHub contribution activity over the last 52 weeks" />
 </div>
 
 ---
 
-## 🌟 Top Contributed Repositories
+## 🌟 Featured Project
 
 <div align="center">
-  <img width="80%" src="https://github-contributor-stats.vercel.app/api?username=axyz97836&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
+  <a href="https://github.com/axyz97836/SentinaAI">
+    <img src="https://img.shields.io/badge/Featured%20Project-SentinelAI-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="SentinelAI featured project" />
+  </a>
+  <p><b>SentinelAI: Fraud & Risk Intelligence Platform</b></p>
+  <p>A project focused on transaction risk scoring, fraud detection, and explainable investigations.</p>
 </div>
 
 ---
@@ -137,7 +131,7 @@ Earned both the **Completionist** and **Completionist++** milestones during Hack
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axyz97836/axyz97836/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/axyz97836/axyz97836/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/axyz97836/axyz97836/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/axyz97836/axyz97836/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
   </picture>
 </div>
 
