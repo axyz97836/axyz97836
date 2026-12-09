@@ -1,3 +1,67 @@
+import json
+import os
+import sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+from xml.sax.saxutils import escape
+
+API_URL = "https://api.github.com/graphql"
+QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+          }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def fetch_contributions(username: str, token: str) -> list[dict]:
+    end_time = datetime.now(timezone.utc)
+    start_time = end_time - timedelta(days=365)
+    payload = json.dumps(
+        {
+            "query": QUERY,
+            "variables": {
+                "login": username,
+                "from": start_time.isoformat().replace("+00:00", "Z"),
+                "to": end_time.isoformat().replace("+00:00", "Z"),
+            },
+        }
+    ).encode("utf-8")
+    request = Request(
+        API_URL,
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "User-Agent": "github-profile-contribution-chart",
+        },
+        method="POST",
+    )
+
+    try:
+        with urlopen(request, timeout=30) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except (HTTPError, URLError, TimeoutError) as exc:
+        raise RuntimeError(f"GitHub GraphQL request failed: {exc}") from exc
+
+    if data.get("errors"):
+        messages = "; ".join(
+            item.get("message", "Unknown GraphQL error")
+            for item in data["errors"]
+        )
         raise RuntimeError(f"GitHub GraphQL returned an error: {messages}")
 
     user = (data.get("data") or {}).get("user")
