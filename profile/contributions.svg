@@ -2,7 +2,7 @@
 <defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#2563eb"/></linearGradient></defs>
 <rect width="100%" height="100%" rx="14" fill="#0d1117"/>
 <text x="32" y="36" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="20" font-weight="700">Contribution Activity</text>
-<text x="968" y="36" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">133 contributions · last 52 weeks</text>
+<text x="968" y="36" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">134 contributions · last 52 weeks</text>
 <line x1="62" y1="252.0" x2="972" y2="252.0" stroke="#30363d" stroke-width="1" />
 <text x="50" y="256.0" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">0</text>
 <line x1="62" y1="207.0" x2="972" y2="207.0" stroke="#30363d" stroke-width="1" />
@@ -76,7 +76,7 @@
 <rect x="905.33" y="252.00" width="10.85" height="1.00" rx="2" fill="url(#bar)" opacity="0.92"><title>0 contributions</title></rect>
 <rect x="922.83" y="223.36" width="10.85" height="28.64" rx="2" fill="url(#bar)" opacity="0.92"><title>7 contributions</title></rect>
 <rect x="940.33" y="252.00" width="10.85" height="1.00" rx="2" fill="url(#bar)" opacity="0.92"><title>0 contributions</title></rect>
-<rect x="957.83" y="227.45" width="10.85" height="24.55" rx="2" fill="url(#bar)" opacity="0.92"><title>6 contributions</title></rect>
+<rect x="957.83" y="223.36" width="10.85" height="28.64" rx="2" fill="url(#bar)" opacity="0.92"><title>7 contributions</title></rect>
 <text x="954.5" y="282" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">Dec</text>
 <text x="62" y="282" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">52 weeks ago</text>
 <text x="972" y="282" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="11">Today</text>
